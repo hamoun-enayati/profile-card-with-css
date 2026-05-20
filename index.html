@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <link rel="stylesheet" href="styel.css" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div id="user_profile">
+      <div id="background_top">
+        <img
+          id="profile_picture"
+          src="./assets/profile_picture.jpg"
+          alt="profile picture"
+        />
+      </div>
+      <div id="user_info" style = "text-align: center;">
+        <h2 id="username" style = "position: relative; top: 10px">CodingLab</h2>
+        <p id="user_discription" style="color : gray; font-size: 14px">Youtuber and Blogger</p>
+        <img class = "social_icon" src="./assets/icons/youtube.svg" alt="youtube icon" />
+        <img class = "social_icon" src="./assets/icons/twitter.svg" alt="twitter icon" />
+        <img class = "social_icon" src="./assets/icons/instagram.svg" alt="twitter icon" />
+      </div>
+      <br>
+      <div id="actions" style = "text-align: center;">
+        <input
+          class="button"
+          id="subscribe_button"
+          type="button"
+          value="Subscribe"
+        />
+        <input
+          class="button"
+          id="message_button"
+          type="button"
+          value="Message"
+        />
+      </div>
+
+      <br>
+      <div id="user_statistics" style="text-align: center;">
+        <section class = "stat_section" id="received_likes">
+          <img class = "stat_icon" src="./assets/stats/heart.svg" alt="" />
+          <p class = "num_stats" id = "num_likes" >1.8k</p>
+        </section>
+        <section class = "stat_section" id="received_comments">
+          <img class = "stat_icon" src="./assets/stats/comment.svg" alt="" />
+          <p class = "num_stats" id = "num_comments">892</p>
+        </section>
+        <section class = "stat_section" id="shares">
+          <img class = "stat_icon" src="./assets/stats/share.svg" alt="" />
+          <p class = "num_stats" id = "num_shares">121</p>
+        </section>
+      </div>
+    </div>
+  </body>
+</html>

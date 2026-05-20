@@ -1,0 +1,79 @@
+html {
+  background-color: whitesmoke;
+  justify-items: center;
+}
+
+#user_profile {
+  width: 400px;
+  height: 500px;
+  border-radius: 20px;
+  overflow: hidden;
+  background-color: white;
+}
+#background_top {
+  display: flex;
+  background-color: rgb(83, 83, 232);
+  justify-content: center;
+}
+
+#profile_picture {
+  position: relative;
+  border-radius: 50%;
+  top: 20px;
+  border-style: solid;
+  border-color: rgb(67, 67, 238);
+  border-width: 4px;
+}
+
+#user_statistics {
+  display: flex;
+  justify-content: center;
+}
+
+.stat_section {
+  display: flex;
+  padding-bottom: 5px;
+  padding-top: 5px;
+  padding-left: 10px;
+  padding-right: 10px;
+  height: 20px;
+}
+
+.social_icon {
+  width: 30px;
+  text-align: center;
+  padding-left: 15px;
+  padding-right: 15px;
+}
+
+.stat_icon {
+  width: 20px;
+  border-left: solid;
+  border-color: rgb(67, 67, 238);
+  padding-left: 5px;
+}
+
+p,
+h2 {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.button {
+  background-color: rgb(67, 67, 238);
+  color: white;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 13px;
+  height: 30px;
+  width: 100px;
+  border-radius: 15px;
+  margin-right: 10px;
+  margin-left: 10px;
+  border-style: hidden;
+}
+
+.num_stats {
+  font-size: 10px;
+  align-self: center;
+  padding-left: 5px;
+  margin-right: 10px;
+}
